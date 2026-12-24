@@ -69,7 +69,9 @@
 
   <style>
     .error-hero-section {
-      background: linear-gradient(180deg, #FAF8F5 0%, #FFFFFF 100%);
+      background: radial-gradient(circle at 80% 25%, rgba(26, 117, 120, 0.2) 0%, transparent 45%),
+                  radial-gradient(circle at 20% 80%, rgba(198, 147, 70, 0.14) 0%, transparent 50%),
+                  linear-gradient(180deg, #0D1520 0%, #101D2B 100%);
       padding: clamp(3.5rem, 6vw, 5.5rem) 0;
       position: relative;
     }
@@ -78,8 +80,9 @@
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      background: rgba(2, 128, 144, 0.08);
-      color: #028090;
+      background: rgba(58, 180, 176, 0.14);
+      border: 1px solid rgba(58, 180, 176, 0.35);
+      color: #3AB4B0;
       padding: 0.45rem 1.25rem;
       border-radius: 50px;
       font-weight: 700;
@@ -93,22 +96,22 @@
       font-size: clamp(5.5rem, 14vw, 8.5rem);
       font-weight: 800;
       line-height: 1;
-      color: #0d2b45;
+      color: #FFFFFF;
       letter-spacing: -3px;
       margin-bottom: 0.5rem;
     }
 
     .error-number span {
-      color: #028090;
+      color: #E2BB66;
       display: inline-block;
       position: relative;
     }
 
     .error-help-card {
-      background: #FFFFFF;
-      border: 1px solid rgba(13, 43, 69, 0.08);
+      background: #142233;
+      border: 1px solid rgba(198, 147, 70, 0.28);
       border-radius: 1.25rem;
-      box-shadow: 0 12px 36px rgba(13, 43, 69, 0.06);
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.38);
       padding: 1.75rem 2rem;
       max-width: 580px;
       margin: 2.5rem auto 0 auto;
@@ -147,7 +150,7 @@
       <div class="container-fluid px-3 px-md-4 px-xl-5 container-max-1720">
         <!-- Clinic Logo / Wordmark -->
         <a class="navbar-brand-custom" href="index.html" aria-label="Dr. Anil's Physiotherapy and Pain Relief Clinic Home">
-          <img src="assets/icons/logo.png" alt="Dr. Anil's Physiotherapy &amp; Pain Relief" class="navbar-brand-logo">
+          <img src="assets/images/logo.png" alt="Dr. Anil's Physiotherapy &amp; Pain Relief" class="navbar-brand-logo">
         </a>
 
         <!-- Mobile Hamburger Toggle -->
@@ -254,7 +257,7 @@
         <div class="col-lg-4 col-md-6">
           <a href="index.html" class="footer-brand-card d-inline-block mb-3"
             aria-label="Dr. Anil's Physiotherapy Clinic Home">
-            <img src="assets/icons/logo.png" alt="Dr. Anil's Physiotherapy &amp; Pain Relief"
+            <img src="assets/images/logo.png" alt="Dr. Anil's Physiotherapy &amp; Pain Relief"
               class="footer-brand-logo">
           </a>
           <p class="footer-desc-text">

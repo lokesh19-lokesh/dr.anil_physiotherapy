@@ -70,61 +70,63 @@
 
   <style>
     .thankyou-hero {
-      background: linear-gradient(180deg, #FAF8F5 0%, #FFFFFF 100%);
+      background: radial-gradient(circle at 80% 20%, rgba(26, 117, 120, 0.2) 0%, transparent 45%),
+                  radial-gradient(circle at 20% 80%, rgba(198, 147, 70, 0.14) 0%, transparent 50%),
+                  linear-gradient(180deg, #0D1520 0%, #101D2B 100%);
       padding: 3.5rem 0 4.5rem 0;
     }
 
     .thankyou-check-circle {
       width: 90px;
       height: 90px;
-      background: rgba(16, 185, 129, 0.12);
-      border: 3px solid rgba(16, 185, 129, 0.3);
+      background: rgba(58, 180, 176, 0.15);
+      border: 3px solid rgba(58, 180, 176, 0.45);
       border-radius: 50%;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       font-size: 2.8rem;
-      color: #059669;
+      color: #3AB4B0;
       margin-bottom: 1.5rem;
       animation: pulseGreen 2s infinite;
     }
 
     @keyframes pulseGreen {
       0% {
-        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4);
+        box-shadow: 0 0 0 0 rgba(26, 117, 120, 0.4);
       }
 
       70% {
-        box-shadow: 0 0 0 16px rgba(16, 185, 129, 0);
+        box-shadow: 0 0 0 16px rgba(26, 117, 120, 0);
       }
 
       100% {
-        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+        box-shadow: 0 0 0 0 rgba(26, 117, 120, 0);
       }
     }
 
     .thankyou-step-card {
-      background: #FFFFFF;
-      border: 1.5px solid var(--color-border-subtle);
+      background: #142233;
+      border: 1.5px solid rgba(198, 147, 70, 0.22);
       border-radius: 18px;
       padding: 1.6rem 1.4rem;
       height: 100%;
-      box-shadow: 0 8px 24px rgba(15, 45, 74, 0.04);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
       transition: var(--transition-smooth);
     }
 
     .thankyou-step-card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 14px 30px rgba(15, 45, 74, 0.08);
-      border-color: var(--color-soft-teal);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.42);
+      border-color: #E2BB66;
     }
 
     .step-number-badge {
       width: 36px;
       height: 36px;
       border-radius: 50%;
-      background: var(--color-deep-navy);
-      color: #FFFFFF;
+      background: linear-gradient(135deg, #D9AA55 0%, #C18B36 100%);
+      color: #0B131D;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -169,7 +171,7 @@
       <div class="container-fluid px-3 px-md-4 px-xl-5 container-max-1720">
         <!-- Clinic Logo / Wordmark -->
         <a class="navbar-brand-custom" href="index.html" aria-label="Dr. Anil's Physiotherapy and Pain Relief Clinic Home">
-          <img src="assets/icons/logo.png" alt="Dr. Anil's Physiotherapy &amp; Pain Relief" class="navbar-brand-logo">
+          <img src="assets/images/logo.png" alt="Dr. Anil's Physiotherapy &amp; Pain Relief" class="navbar-brand-logo">
         </a>
 
         <!-- Mobile Hamburger Toggle -->
@@ -351,7 +353,7 @@
       <div class="row g-4 justify-content-between">
         <div class="col-lg-4 col-md-6">
           <a href="index.html" class="footer-brand-card d-inline-block mb-3" aria-label="Dr. Anil's Physiotherapy Clinic Home">
-            <img src="assets/icons/logo.png" alt="Dr. Anil's Physiotherapy &amp; Pain Relief" class="footer-brand-logo">
+            <img src="assets/images/logo.png" alt="Dr. Anil's Physiotherapy &amp; Pain Relief" class="footer-brand-logo">
           </a>
           <p class="footer-desc-text">
             Dedicated, patient-centered physiotherapy and pain relief clinic located in Miyapur, Hyderabad. Committed to
