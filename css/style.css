@@ -237,8 +237,8 @@ a:hover {
 }
 
 .site-header .navbar {
-  padding-top: 0.55rem;
-  padding-bottom: 0.55rem;
+  padding-top: 0.28rem !important;
+  padding-bottom: 0.28rem !important;
   transition: padding 0.3s ease;
 }
 
@@ -249,8 +249,8 @@ a:hover {
 }
 
 .site-header.scrolled .navbar {
-  padding-top: 0.4rem;
-  padding-bottom: 0.4rem;
+  padding-top: 0.22rem !important;
+  padding-bottom: 0.22rem !important;
 }
 
 .site-header .navbar-toggler {
@@ -270,9 +270,9 @@ a:hover {
 }
 
 .navbar-brand-logo {
-  height: 78px;
+  height: 112px;
   width: auto;
-  max-width: 88px;
+  max-width: 120px;
   object-fit: contain;
   display: block;
   border-radius: 10px;
@@ -280,7 +280,8 @@ a:hover {
 }
 
 .site-header.scrolled .navbar-brand-logo {
-  height: 62px;
+  height: 84px;
+  max-width: 96px;
 }
 
 .navbar-brand-custom:hover .navbar-brand-logo {
@@ -304,12 +305,12 @@ a:hover {
 }
 
 .footer-brand-logo {
-  height: 156px;
+  height: 185px;
   width: auto;
-  max-width: 180px;
+  max-width: 210px;
   object-fit: contain;
   display: block;
-  border-radius: 12px;
+  border-radius: 14px;
 }
 
 .brand-emblem {
@@ -2041,18 +2042,18 @@ a:hover {
 
 @media (max-width: 575.98px) {
   .site-header .navbar {
-    padding-top: 0.75rem;
-    padding-bottom: 0.75rem;
+    padding-top: 0.35rem !important;
+    padding-bottom: 0.35rem !important;
   }
 
   .navbar-brand-logo {
-    height: 60px;
-    max-width: 66px;
+    height: 76px;
+    max-width: 84px;
   }
 
   .footer-brand-logo {
-    height: 132px;
-    max-width: 150px;
+    height: 155px;
+    max-width: 175px;
   }
 
   .brand-emblem {
